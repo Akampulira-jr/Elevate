@@ -7,64 +7,67 @@ const headerToggle = document.querySelector(".header__toggle");
 const headerNav = document.querySelector(".header__nav");
 const headerLinks = document.querySelectorAll(".header__link");
 
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
 if (headerToggle && headerNav) {
+  function setMenuOpen(open) {
+    headerToggle.setAttribute("aria-expanded", String(open));
+    headerToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+    headerNav.classList.toggle("active", open);
+  }
+
   headerToggle.addEventListener("click", () => {
-    const isExpanded = headerToggle.getAttribute("aria-expanded") === "true";
-
-    headerToggle.setAttribute("aria-expanded", String(!isExpanded));
-
-    headerNav.classList.toggle("active");
+    setMenuOpen(headerToggle.getAttribute("aria-expanded") !== "true");
   });
-
   headerLinks.forEach((link) => {
-    link.addEventListener("click", () => {
-      headerNav.classList.remove("active");
-
-      headerToggle.setAttribute("aria-expanded", "false");
-    });
+    link.addEventListener("click", () => setMenuOpen(false));
   });
-
   document.addEventListener("click", (event) => {
-    const isClickInsideHeader =
-      headerNav.contains(event.target) || headerToggle.contains(event.target);
-
-    if (!isClickInsideHeader) {
-      headerNav.classList.remove("active");
-
-      headerToggle.setAttribute("aria-expanded", "false");
+    if (!headerNav.contains(event.target) && !headerToggle.contains(event.target)) {
+      setMenuOpen(false);
     }
   });
-
-  window.addEventListener("resize", () => {
-    if (window.innerWidth > 768) {
-      headerNav.classList.remove("active");
-
-      headerToggle.setAttribute("aria-expanded", "false");
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && headerToggle.getAttribute("aria-expanded") === "true") {
+      event.preventDefault();
+      setMenuOpen(false);
+      headerToggle.focus();
     }
+  });
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 768) setMenuOpen(false);
   });
 }
-// Scroll-triggered fade-in for services details
+
+// Content is visible unless observer setup succeeds and motion is welcome.
 document.addEventListener("DOMContentLoaded", () => {
   const items = document.querySelectorAll(".services-details__item");
+  if (!items.length || reducedMotion.matches || !("IntersectionObserver" in window)) return;
 
-  if (!items.length) return;
-
-  const observer = new IntersectionObserver(
-    (entries) => {
+  let observer;
+  function revealAll() {
+    if (observer) observer.disconnect();
+    items.forEach((item) => item.classList.remove("reveal-ready"));
+  }
+  try {
+    observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target); // only animate once
+          observer.unobserve(entry.target);
         }
       });
-    },
-    {
-      threshold: 0.15,
-      rootMargin: "0px 0px -60px 0px",
-    },
-  );
-
-  items.forEach((item) => observer.observe(item));
+    }, { threshold: 0.15, rootMargin: "0px 0px -60px 0px" });
+    items.forEach((item) => {
+      observer.observe(item);
+      item.classList.add("reveal-ready");
+    });
+    reducedMotion.addEventListener("change", (event) => {
+      if (event.matches) revealAll();
+    });
+  } catch {
+    revealAll();
+  }
 });
 /* ===================================
    FAQ ACCORDION
@@ -148,7 +151,7 @@ if (backToTop) {
 
     window.scrollTo({
       top: 0,
-      behavior: "smooth",
+      behavior: reducedMotion.matches ? "instant" : "smooth",
     });
   });
 }
@@ -193,7 +196,7 @@ if (contactForm) {
     }
   }
 
-  function showError(field, message) {
+  function showError(field, errorMessage) {
     const error = getErrorElement(field);
 
     if (field === service) {
@@ -207,7 +210,7 @@ if (contactForm) {
     field.setAttribute("aria-invalid", "true");
 
     if (error) {
-      error.textContent = message;
+      error.textContent = errorMessage;
       error.hidden = false;
     }
   }
@@ -252,7 +255,11 @@ if (contactForm) {
     /* PHONE — OPTIONAL */
 
     if (field === phone) {
-      if (value && !/^[+\d\s().-]{7,20}$/.test(value)) {
+      const digitCount = value.replace(/\D/g, "").length;
+      if (
+        value &&
+        (!/^\+?[\d\s().-]{1,30}$/.test(value) || digitCount < 7 || digitCount > 15)
+      ) {
         showError(field, "Please enter a valid phone number.");
 
         return false;

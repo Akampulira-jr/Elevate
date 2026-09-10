@@ -166,6 +166,7 @@
     </script>
   </head>
   <body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header id="header" class="header">
       <div class="header__container">
         <!-- Logo -->
@@ -232,7 +233,7 @@
     <!-- ===================================
      MAIN CONTENT
 =================================== -->
-    <main id="main-content">
+    <main id="main-content" tabindex="-1">
       <!-- ===================================
          HERO
     =================================== -->
@@ -241,33 +242,37 @@
           <div class="hero__container">
             <!-- Hero Content -->
             <article class="hero__content">
-              <p class="hero__badge">Digital Solutions That Drive Growth</p>
+              <p class="hero__badge">DIGITAL SOLUTIONS FOR MODERN BUSINESSES</p>
 
               <h1 class="hero__title">
-                Elevating Businesses Through
+                Building Digital Solutions
                 <span class="hero__title-highlight">
-                  Smart Digital Solutions
+                  That Move Businesses Forward
                 </span>
               </h1>
 
               <p class="hero__description">
-                We design and develop modern websites, web applications, brand
-                identities, and digital solutions that help businesses establish
-                a strong online presence and achieve sustainable growth.
+                We design websites, web applications and digital systems that help
+                businesses attract customers, simplify operations and grow with
+                confidence.
               </p>
 
               <nav class="hero__actions" aria-label="Hero actions">
                 <a href="#contact" class="hero__button hero__button--primary">
-                  Let's Talk
+                  Start a Project
                 </a>
 
                 <a
-                  href="#services"
+                  href="#portfolio"
                   class="hero__button hero__button--secondary"
                 >
-                  Our Services
+                  Explore Our Work
                 </a>
               </nav>
+
+              <p class="hero__capabilities">
+                Websites • Web Applications • Business Systems • Digital Strategy
+              </p>
             </article>
 
             <!-- Hero Illustration -->
@@ -753,7 +758,9 @@
                   class="portfolio__button portfolio__button--primary"
                 >
                   Live Preview &nbsp;
-                  <span class="material-symbols-outlined">launch</span>
+                  <span class="material-symbols-outlined" aria-hidden="true"
+                    >launch</span
+                  >
                 </a>
 
                 <a
@@ -761,7 +768,9 @@
                   class="portfolio__button portfolio__button--secondary"
                 >
                   Start Your Project &nbsp;
-                  <span class="material-symbols-outlined">arrow_forward</span>
+                  <span class="material-symbols-outlined" aria-hidden="true"
+                    >arrow_forward</span
+                  >
                 </a>
               </footer>
             </div>
@@ -2066,7 +2075,7 @@
               </li>
 
               <li class="footer__item">
-                <a href="#web-application" class="footer__link">
+                <a href="#web-applications" class="footer__link">
                   Web Applications
                 </a>
               </li>
