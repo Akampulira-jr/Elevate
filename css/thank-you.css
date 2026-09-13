@@ -6,8 +6,6 @@
 :root {
   --primary-color: #0f172a;
   --secondary-color: #2563eb;
-  --accent-color: #3b82f6;
-  --background-color: #f8fafc;
   --surface-color: #ffffff;
   --text-color: #334155;
   --heading-color: #0f172a;
@@ -116,14 +114,9 @@ body {
   color: #ffffff;
   text-decoration: none;
   font-weight: 600;
-  transition: var(--transition);
+  transition: background-color var(--transition), color var(--transition), transform var(--transition);
 }
 
-.btn:hover,
-.btn:focus-visible {
-  background: var(--primary-color);
-  transform: translateY(-2px);
-}
 
 /* Secondary Button */
 
@@ -138,14 +131,34 @@ body {
   color: var(--secondary-color);
   text-decoration: none;
   font-weight: 600;
-  transition: var(--transition);
+  transition: background-color var(--transition), color var(--transition), transform var(--transition);
 }
 
-.btn-secondary:hover,
-.btn-secondary:focus-visible {
-  background: var(--secondary-color);
-  color: #ffffff;
-  transform: translateY(-2px);
+
+/* Focus does not move either action or change document flow. */
+.thank-you-actions a:focus-visible {
+  outline: 3px solid var(--heading-color);
+  outline-offset: 4px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    background: var(--primary-color);
+    transform: translateY(-2px);
+  }
+  .btn-secondary:hover {
+    background: var(--secondary-color);
+    color: #ffffff;
+    transform: translateY(-2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .thank-you-actions a {
+    transform: none !important;
+    transition: none !important;
+  }
 }
 
 /* ==========================================

@@ -47,6 +47,7 @@
     <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
 
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <!-- ===================================
        OPEN GRAPH / FACEBOOK / LINK SHARING
@@ -71,9 +72,9 @@
       content="https://elevatebusinesssolutions.dev/images/og-image.png"
     />
 
-    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:width" content="867" />
 
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:height" content="453" />
 
     <meta
       property="og:image:alt"
@@ -119,19 +120,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Material+Symbols+Outlined&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
-    />
-
-    <!-- ===================================
-       FONT AWESOME
-  ==================================== -->
-
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
     />
 
     <!-- ===================================
@@ -179,8 +169,8 @@
             src="images/logo.avif"
             alt="Elevate Business Solutions Logo"
             class="header__logo-image"
-            width="160"
-            height="60"
+            width="1080"
+            height="474"
           />
         </a>
 
@@ -224,9 +214,10 @@
           aria-controls="primary-navigation"
           aria-expanded="false"
         >
-          <span class="material-symbols-outlined" aria-hidden="true">
-            menu
-          </span>
+          <svg class="header__toggle-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path class="header__toggle-menu" d="M4 6h16M4 12h16M4 18h16" />
+            <path class="header__toggle-close" d="m6 6 12 12M18 6 6 18" />
+          </svg>
         </button>
       </div>
     </header>
@@ -281,13 +272,56 @@
                 class="hero__image"
                 src="images/elevate-hero.webp"
                 alt="Responsive web design and digital solutions by Elevate Business Solutions."
-                width="1600"
-                height="1200"
+                width="1080"
+                height="720"
                 loading="eager"
                 decoding="async"
                 fetchpriority="high"
               />
             </figure>
+          </div>
+        </div>
+      </section>
+      <section id="problems" class="problems" aria-labelledby="problems-heading">
+        <div class="container">
+          <header class="problems__header">
+            <p class="problems__tag">WHAT WE SOLVE</p>
+            <h2 id="problems-heading" class="problems__heading">
+              Technology Should Solve Business Problems
+            </h2>
+            <p class="problems__intro">
+              We help businesses overcome digital challenges with practical solutions designed around how they actually work.
+            </p>
+          </header>
+          <div class="problems__rows">
+            <article class="problems__row" aria-labelledby="problem-01-heading">
+              <span class="problems__number" aria-hidden="true">01</span>
+              <div class="problems__content">
+                <h3 id="problem-01-heading" class="problems__title">Customers Can’t Find You</h3>
+                <p class="problems__description">Weak online visibility can mean missed opportunities. We help businesses build a stronger digital presence that makes it easier for customers to discover, understand and contact them.</p>
+              </div>
+            </article>
+            <article class="problems__row" aria-labelledby="problem-02-heading">
+              <span class="problems__number" aria-hidden="true">02</span>
+              <div class="problems__content">
+                <h3 id="problem-02-heading" class="problems__title">Manual Work Slows You Down</h3>
+                <p class="problems__description">Repetitive tasks, spreadsheets and disconnected processes waste time. We design digital tools that simplify everyday operations and reduce unnecessary manual work.</p>
+              </div>
+            </article>
+            <article class="problems__row" aria-labelledby="problem-03-heading">
+              <span class="problems__number" aria-hidden="true">03</span>
+              <div class="problems__content">
+                <h3 id="problem-03-heading" class="problems__title">Your Systems Don’t Connect</h3>
+                <p class="problems__description">When information is scattered across different tools, managing the business becomes harder. We help connect workflows, platforms and data so things work together more smoothly.</p>
+              </div>
+            </article>
+            <article class="problems__row" aria-labelledby="problem-04-heading">
+              <span class="problems__number" aria-hidden="true">04</span>
+              <div class="problems__content">
+                <h3 id="problem-04-heading" class="problems__title">Existing Software Doesn’t Fit</h3>
+                <p class="problems__description">Off-the-shelf software does not always match how a business actually operates. We can build tailored digital solutions around specific needs and workflows.</p>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -305,14 +339,11 @@
             <p class="services__badge">Our Services</p>
 
             <h2 id="services-heading" class="services__title">
-              Digital Solutions Built for Growth
+              Digital Solutions Built Around Your Business
             </h2>
 
             <p class="services__description">
-              From beautiful websites to powerful web applications and strategic
-              branding, we help businesses create exceptional digital
-              experiences that attract customers, strengthen their online
-              presence, and accelerate sustainable growth.
+              We design websites, web applications, brand identities and digital solutions that help businesses attract customers, improve operations and build stronger digital foundations.
             </p>
           </header>
 
@@ -325,10 +356,10 @@
               <figure class="services__figure">
                 <img
                   src="images/responsive-design.png"
-                  alt="Responsive web design icon"
+                  alt=""
                   class="services__icon"
-                  width="80"
-                  height="80"
+                  width="240"
+                  height="160"
                   loading="lazy"
                 />
               </figure>
@@ -338,12 +369,11 @@
               </header>
 
               <p class="services__card-description">
-                Beautiful, fast, and responsive websites designed to build
-                trust, generate leads, and grow your business.
+                Professional, responsive websites built to strengthen your online presence, earn customer trust and turn more visitors into enquiries.
               </p>
 
               <footer class="services__card-footer">
-                <a href="#web-design" class="services__link"> Learn More → </a>
+                <a href="#web-design" class="services__link" aria-label="Learn More about Web Design"> Learn More → </a>
               </footer>
             </article>
 
@@ -354,7 +384,7 @@
               <figure class="services__figure">
                 <img
                   src="images/web-apps.png"
-                  alt="Web application development icon"
+                  alt=""
                   class="services__icon"
                   width="80"
                   height="80"
@@ -367,12 +397,11 @@
               </header>
 
               <p class="services__card-description">
-                Custom web applications that automate workflows, improve
-                productivity, and support business growth.
+                Custom web applications that simplify workflows, automate repetitive tasks and support the way your business actually operates.
               </p>
 
               <footer class="services__card-footer">
-                <a href="#web-applications" class="services__link">
+                <a href="#web-applications" class="services__link" aria-label="Learn More about Web Applications">
                   Learn More →
                 </a>
               </footer>
@@ -385,7 +414,7 @@
               <figure class="services__figure">
                 <img
                   src="images/branding.png"
-                  alt="Brand identity icon"
+                  alt=""
                   class="services__icon"
                   width="80"
                   height="80"
@@ -398,12 +427,11 @@
               </header>
 
               <p class="services__card-description">
-                Create a memorable brand identity that customers recognize,
-                trust, and remember.
+                Clear, consistent brand identities that help customers recognize your business, understand what you stand for and remember you.
               </p>
 
               <footer class="services__card-footer">
-                <a href="#brand-identity" class="services__link">
+                <a href="#brand-identity" class="services__link" aria-label="Learn More about Brand Identity">
                   Learn More →
                 </a>
               </footer>
@@ -416,7 +444,7 @@
               <figure class="services__figure">
                 <img
                   src="images/innovation.png"
-                  alt="Digital solutions icon"
+                  alt=""
                   class="services__icon"
                   width="80"
                   height="80"
@@ -429,12 +457,11 @@
               </header>
 
               <p class="services__card-description">
-                From SEO to business automation, we deliver digital solutions
-                that help your business stay ahead in today's digital world.
+                Practical digital systems, integrations and improvements that help connect tools, streamline operations and support long-term growth.
               </p>
 
               <footer class="services__card-footer">
-                <a href="#digital-solutions" class="services__link">
+                <a href="#digital-solutions" class="services__link" aria-label="Learn More about Digital Solutions">
                   Learn More →
                 </a>
               </footer>
@@ -460,14 +487,11 @@
             <p class="services-details__tag">Service Details</p>
 
             <h2 id="services-details-heading" class="services-details__heading">
-              Explore Our Digital Services
+              What We Can Build for Your Business
             </h2>
 
             <p class="services-details__intro">
-              Every business is unique. We deliver tailored digital solutions
-              that help businesses establish a strong online presence, improve
-              efficiency, strengthen their brand, and achieve sustainable
-              growth.
+              From customer-facing websites to tools that reduce manual work and connect your systems, we design digital solutions around how your business operates.
             </p>
           </header>
 
@@ -481,8 +505,8 @@
                 src="images/web-design.webp"
                 alt="Professional web design services."
                 class="services-details__image"
-                width="800"
-                height="600"
+                width="1080"
+                height="719"
                 loading="lazy"
                 decoding="async"
               />
@@ -494,9 +518,7 @@
               </header>
 
               <p class="services-details__description">
-                We design beautiful, responsive, fast-loading websites that
-                strengthen your brand, improve user experience, and convert
-                visitors into customers.
+                We build professional, responsive websites that make it easier for customers to find your business, understand what you offer and contact you—turning your online presence into a practical business tool.
               </p>
 
               <ul class="services-details__list">
@@ -534,8 +556,8 @@
                 src="images/web-apps.webp"
                 alt="Custom web application development."
                 class="services-details__image"
-                width="800"
-                height="600"
+                width="1080"
+                height="719"
                 loading="lazy"
                 decoding="async"
               />
@@ -547,8 +569,7 @@
               </header>
 
               <p class="services-details__description">
-                We develop secure, scalable web applications that automate
-                business processes and improve productivity.
+                We build web applications around how your business actually works, helping automate repetitive tasks, organize information and make everyday operations easier to manage.
               </p>
 
               <ul class="services-details__list">
@@ -583,8 +604,8 @@
                 src="images/brand-identity.webp"
                 alt="Brand identity design services."
                 class="services-details__image"
-                width="800"
-                height="600"
+                width="1080"
+                height="719"
                 loading="lazy"
                 decoding="async"
               />
@@ -596,9 +617,7 @@
               </header>
 
               <p class="services-details__description">
-                Build a memorable brand with professional visual identity
-                solutions that inspire trust, recognition, and long-term
-                customer loyalty.
+                We create clear, consistent brand identities across your website, social channels and business materials, helping customers recognize your business and understand what you stand for.
               </p>
 
               <ul class="services-details__list">
@@ -636,8 +655,8 @@
                 src="images/digital-solutions.webp"
                 alt="Business digital solutions."
                 class="services-details__image"
-                width="800"
-                height="600"
+                width="1080"
+                height="719"
                 loading="lazy"
                 decoding="async"
               />
@@ -649,29 +668,20 @@
               </header>
 
               <p class="services-details__description">
-                We help businesses grow through digital strategy, automation,
-                optimization, analytics, and ongoing technical support.
+                We help improve the way your digital tools work together—from connecting systems and improving information flow to maintaining and optimizing the technology your business depends on.
               </p>
 
               <ul class="services-details__list">
-                <li class="services-details__list-item">SEO Optimization</li>
-
+                <li class="services-details__list-item">System Integration</li>
+                <li class="services-details__list-item">Workflow Improvement</li>
                 <li class="services-details__list-item">Website Maintenance</li>
-
-                <li class="services-details__list-item">
-                  Performance Optimization
-                </li>
-
-                <li class="services-details__list-item">Business Consulting</li>
-
-                <li class="services-details__list-item">
-                  Digital Transformation
-                </li>
+                <li class="services-details__list-item">Performance Optimization</li>
+                <li class="services-details__list-item">Digital Strategy</li>
               </ul>
 
               <footer class="services-details__footer">
                 <a href="#contact" class="services-details__button">
-                  Let's Grow Your Business
+                  Discuss Your Digital Needs
                 </a>
               </footer>
             </div>
@@ -682,99 +692,156 @@
      PORTFOLIO
 =================================== -->
 
-      <section
-        id="portfolio"
-        class="section portfolio"
-        aria-labelledby="portfolio-heading"
-      >
+      <section id="portfolio" class="section portfolio" aria-labelledby="portfolio-heading">
         <div class="container">
           <header class="portfolio__header">
             <p class="portfolio__tag">OUR PORTFOLIO</p>
-
-            <h2 id="portfolio-heading" class="portfolio__heading">
-              Featured Project
-            </h2>
-
-            <p class="portfolio__intro">
-              Every successful digital journey begins with a great project.
-              Here's a look at our flagship website, designed to showcase our
-              expertise in modern web design, branding, and digital solutions.
-            </p>
+            <h2 id="portfolio-heading" class="portfolio__heading">SELECTED WORK</h2>
+            <p class="portfolio__intro">Explore a live client website, an interactive travel concept and our own digital platform—each showing how Elevate Business Solutions turns a project brief into practical, usable digital work.</p>
           </header>
-
-          <article class="portfolio__project">
-            <figure class="portfolio__figure">
-              <img
-                src="images/elevate-business-solutions.webp"
-                alt="Elevate Business Solutions website preview"
-                class="portfolio__image"
-                width="1200"
-                height="800"
-                loading="lazy"
-                decoding="async"
-              />
-            </figure>
-
-            <div class="portfolio__content">
-              <p class="portfolio__category">
-                Web Design • Brand Identity • Digital Solutions
-              </p>
-
-              <header class="portfolio__content-header">
-                <h3 class="portfolio__title">Elevate Business Solutions</h3>
-              </header>
-
-              <p class="portfolio__description">
-                A modern, responsive digital agency website designed to help
-                businesses establish a strong online presence through clean
-                design, exceptional user experience, and high-performance web
-                technologies.
-              </p>
-
-              <section
-                class="portfolio__technologies"
-                aria-labelledby="portfolio-tech-heading"
-              >
-                <h4 id="portfolio-tech-heading" class="portfolio__subtitle">
-                  Technologies Used
-                </h4>
-
-                <ul class="portfolio__list">
-                  <li class="portfolio__list-item">HTML5 Semantic Elements</li>
-
-                  <li class="portfolio__list-item">Modern CSS</li>
-
-                  <li class="portfolio__list-item">JavaScript</li>
-
-                  <li class="portfolio__list-item">Responsive Design</li>
-
-                  <li class="portfolio__list-item">Performance Optimisation</li>
-                </ul>
-              </section>
-
-              <footer class="portfolio__footer">
-                <a
-                  href="#"
-                  class="portfolio__button portfolio__button--primary"
-                >
-                  Live Preview &nbsp;
-                  <span class="material-symbols-outlined" aria-hidden="true"
-                    >launch</span
-                  >
-                </a>
-
-                <a
-                  href="#contact"
-                  class="portfolio__button portfolio__button--secondary"
-                >
-                  Start Your Project &nbsp;
-                  <span class="material-symbols-outlined" aria-hidden="true"
-                    >arrow_forward</span
-                  >
-                </a>
-              </footer>
-            </div>
-          </article>
+          <div class="portfolio__grid">
+            <article id="portfolio-gers-styles" class="portfolio__project" aria-labelledby="portfolio-gers-styles-title">
+              <figure class="portfolio__figure">
+                <img
+                  src="images/gers-styles-portfolio.webp"
+                  alt="GERS STYLES website showing its branding, a couple in formal clothing and the Your Style, Your Fit, Your Gers hero."
+                  class="portfolio__image"
+                  width="860"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div class="portfolio__content">
+                <header class="portfolio__project-header">
+                  <p class="portfolio__status">LIVE CLIENT PROJECT</p>
+                  <p class="portfolio__category">Business Website • SEO • Digital Presence</p>
+                  <h3 id="portfolio-gers-styles-title" class="portfolio__title">GERS STYLES</h3>
+                </header>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-gers-styles-brief" class="portfolio__subtitle">Business Need / Brief</h4>
+                  <p>Present a Ugandan tailoring and uniforms business online, helping customers explore its services, find business information and make enquiries.</p>
+                </div>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-gers-styles-built" class="portfolio__subtitle">What We Built</h4>
+                  <p>A responsive website presenting collections and tailoring services, with clear contact routes, an SEO foundation and business-location information.</p>
+                </div>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-gers-styles-capabilities" class="portfolio__subtitle">Key Capabilities</h4>
+                  <ul class="portfolio__list" aria-labelledby="portfolio-gers-styles-capabilities">
+                    <li>Collections and services presentation</li>
+                    <li>Contact and enquiry routes</li>
+                    <li>SEO foundation and local business visibility support</li>
+                    <li>Responsive desktop and mobile layouts</li>
+                  </ul>
+                </div>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-gers-styles-result" class="portfolio__subtitle">Finished Result</h4>
+                  <p>A live business website bringing services, collections and customer contact information together.</p>
+                </div>
+                <footer class="portfolio__footer">
+                  <a href="https://gersstyles.com/" class="portfolio__button" aria-label="View Live Website - GERS STYLES">
+                    <span>View Live Website</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
+                  </a>
+                </footer>
+              </div>
+            </article>
+            <article id="portfolio-travel-specialist" class="portfolio__project" aria-labelledby="portfolio-travel-specialist-title">
+              <figure class="portfolio__figure">
+                <img
+                  src="images/travel-specialist-portfolio.webp"
+                  alt="Travel Specialist Uganda Expozed website showing a group of travellers and the Experience Uganda Beyond the Ordinary hero."
+                  class="portfolio__image"
+                  width="1440"
+                  height="960"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div class="portfolio__content">
+                <header class="portfolio__project-header">
+                  <p class="portfolio__status">CONCEPT / INTERACTIVE DEMO</p>
+                  <p class="portfolio__category">Tourism Website • UX • Responsive Development</p>
+                  <h3 id="portfolio-travel-specialist-title" class="portfolio__title">Travel Specialist / Uganda Expozed</h3>
+                </header>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-travel-specialist-brief" class="portfolio__subtitle">Business Need / Brief</h4>
+                  <p>Explore how a tourism website could introduce Uganda’s destinations, travel experiences and transport options through engaging destination storytelling.</p>
+                </div>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-travel-specialist-built" class="portfolio__subtitle">What We Built</h4>
+                  <p>An interactive website concept combining destination content, travel experiences and tourism transport information with responsive navigation.</p>
+                </div>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-travel-specialist-capabilities" class="portfolio__subtitle">Key Capabilities</h4>
+                  <ul class="portfolio__list" aria-labelledby="portfolio-travel-specialist-capabilities">
+                    <li>Uganda destinations and travel experiences</li>
+                    <li>Tourism transport presentation</li>
+                    <li>Destination storytelling and marketing</li>
+                    <li>Accessible navigation and responsive interactions</li>
+                  </ul>
+                </div>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-travel-specialist-result" class="portfolio__subtitle">Finished Result</h4>
+                  <p>A working interactive demo created to demonstrate the concept, not a completed client commission.</p>
+                </div>
+                <footer class="portfolio__footer">
+                  <a href="https://travel-specialist-demo.netlify.app/" class="portfolio__button" aria-label="View Interactive Demo - Travel Specialist / Uganda Expozed">
+                    <span>View Interactive Demo</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
+                  </a>
+                </footer>
+              </div>
+            </article>
+            <article id="portfolio-ebs" class="portfolio__project" aria-labelledby="portfolio-ebs-title">
+              <figure class="portfolio__figure">
+                <img
+                  src="images/elevate-business-solutions-portfolio.webp"
+                  alt="Live Elevate Business Solutions website showing its logo, digital services hero and website imagery."
+                  class="portfolio__image"
+                  width="1440"
+                  height="960"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div class="portfolio__content">
+                <header class="portfolio__project-header">
+                  <p class="portfolio__status">INTERNAL PROJECT</p>
+                  <p class="portfolio__category">Agency Website • Brand Identity • Web Development</p>
+                  <h3 id="portfolio-ebs-title" class="portfolio__title">Elevate Business Solutions</h3>
+                </header>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-ebs-brief" class="portfolio__subtitle">Business Need / Brief</h4>
+                  <p>Create Elevate Business Solutions’ own digital platform to explain its services, present its work and give prospective clients a clear way to get in touch.</p>
+                </div>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-ebs-built" class="portfolio__subtitle">What We Built</h4>
+                  <p>A responsive agency website combining business-focused messaging, structured service information, selected work and clear enquiry pathways within a consistent digital brand.</p>
+                </div>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-ebs-capabilities" class="portfolio__subtitle">Key Capabilities</h4>
+                  <ul class="portfolio__list" aria-labelledby="portfolio-ebs-capabilities">
+                    <li>Service architecture and business-focused messaging</li>
+                    <li>Project enquiry and contact pathways</li>
+                    <li>Consistent brand presentation</li>
+                    <li>Responsive layouts and SEO/social metadata</li>
+                  </ul>
+                </div>
+                <div class="portfolio__detail">
+                  <h4 id="portfolio-ebs-result" class="portfolio__subtitle">Finished Result</h4>
+                  <p>Elevate Business Solutions’ own website, bringing its services, selected work and contact pathways into one digital platform.</p>
+                </div>
+                <footer class="portfolio__footer">
+                  <a href="https://elevatebusinesssolutions.dev/" class="portfolio__button" aria-label="Visit Elevate Business Solutions Website - Elevate Business Solutions">
+                    <span>Visit Elevate Business Solutions Website</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
       <!-- ===================================
@@ -783,158 +850,47 @@
 
       <section id="about" class="section about" aria-labelledby="about-heading">
         <div class="container">
-          <!-- ===================================
-         SECTION HEADER
-    =================================== -->
-
           <header class="about__header">
             <p class="about__tag">ABOUT ELEVATE BUSINESS SOLUTIONS</p>
-
-            <h2 id="about-heading" class="about__heading">
-              Built on Passion. Focused on Results.
-            </h2>
-
-            <p class="about__intro">
-              We help businesses establish a powerful digital presence through
-              modern web design, strategic branding, and innovative digital
-              solutions that inspire confidence, attract customers, and support
-              sustainable growth.
-            </p>
+            <h2 id="about-heading" class="about__heading">Digital Solutions Built Around Real Business Needs</h2>
+            <p class="about__intro">Elevate Business Solutions helps startups, small businesses and growing businesses build practical digital solutions that strengthen their presence, connect them with customers and support the way they work.</p>
           </header>
-
-          <!-- ===================================
-         ABOUT WRAPPER
-    =================================== -->
-
           <div class="about__wrapper">
-            <!-- ===================================
-           AGENCY IMAGE
-      =================================== -->
-            <div class="about__media">
-              <figure class="about__figure">
-                <img
-                  src="images/about-elevatebs.webp"
-                  alt="Professional creating modern digital solutions for business growth"
-                  class="about__image"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                  decoding="async"
-                />
-
-                <figcaption class="visually-hidden">
-                  Elevate Business Solutions helping businesses grow through
-                  modern digital solutions.
-                </figcaption>
-              </figure>
-              <!-- ===================================
-             COMPANY STATISTICS
-        =================================== -->
-
-              <section
-                class="about__stats"
-                aria-labelledby="about-stats-heading"
-              >
-                <h3 id="about-stats-heading" class="about__subtitle">
-                  Elevate at a Glance
-                </h3>
-
-                <ul class="about__stats-list">
-                  <li class="about__stat">
-                    <span class="about__stat-number"> 100% </span>
-
-                    <span class="about__stat-label"> Client Commitment </span>
-                  </li>
-
-                  <li class="about__stat">
-                    <span class="about__stat-number"> Modern </span>
-
-                    <span class="about__stat-label"> Technologies </span>
-                  </li>
-
-                  <li class="about__stat">
-                    <span class="about__stat-number"> 24/7 </span>
-
-                    <span class="about__stat-label"> Support </span>
-                  </li>
-
-                  <li class="about__stat">
-                    <span class="about__stat-number"> Quality </span>
-
-                    <span class="about__stat-label"> Every Project </span>
-                  </li>
-                </ul>
+            <div class="about__content">
+              <section class="about__company" aria-labelledby="about-company-heading">
+                <p class="about__eyebrow">WHO WE ARE</p>
+                <h3 id="about-company-heading" class="about__title">Understanding Your Business Comes First</h3>
+                <p>We work with businesses that need more than a website that simply looks good. Our goal is to understand what the business needs, how customers interact with it and where digital tools can make things clearer, easier or more effective.</p>
+                <p>From customer-facing websites to tailored digital systems, every project is approached around the needs of the business rather than forcing the business into a predefined solution.</p>
+              </section>
+              <section class="about__thinking" aria-labelledby="about-thinking-heading">
+                <p class="about__eyebrow">HOW WE THINK</p>
+                <h3 id="about-thinking-heading" class="about__title">Business Needs First. Technology Second.</h3>
+                <p>Technology should solve a clear problem. Before recommending a solution, we look at the business goal, the people using it and the processes it needs to support. This helps us choose the right level of technology without adding unnecessary complexity.</p>
+              </section>
+              <section class="about__working" aria-labelledby="about-working-heading">
+                <p class="about__eyebrow">HOW WE WORK</p>
+                <h3 id="about-working-heading" class="about__title">Clear, Collaborative and Practical</h3>
+                <p>We keep projects focused through clear communication, defined scope and practical decisions. The aim is to build solutions that are understandable, usable and realistic for the business to manage after launch.</p>
               </section>
             </div>
-
-            <!-- ===================================
-           ABOUT CONTENT
-      =================================== -->
-
-            <article class="about__content">
-              <!-- ===================================
-             WHO WE ARE
-        =================================== -->
-
-              <section
-                class="about__company"
-                aria-labelledby="about-company-heading"
-              >
-                <header class="about__content-header">
-                  <p class="about__eyebrow">WHO WE ARE</p>
-
-                  <h3 id="about-company-heading" class="about__title">
-                    Your Trusted Digital Growth Partner
-                  </h3>
-                </header>
-
-                <p class="about__description">
-                  Elevate Business Solutions was founded with one clear
-                  mission—to help businesses establish a professional online
-                  presence through modern web design, custom digital solutions,
-                  and impactful branding that creates lasting impressions.
-                </p>
-
-                <p class="about__description">
-                  From strategy and design to development and launch, every
-                  project receives personal attention to ensure the final
-                  solution is modern, reliable, scalable, and aligned with your
-                  business goals.
-                </p>
+            <div class="about__media">
+              <figure class="about__figure">
+                <img src="images/about-elevatebs.webp" alt="A person working at a desk with a keyboard, monitor and laptop in a branded office setting." class="about__image" width="1080" height="809" loading="lazy" decoding="async" />
+              </figure>
+              <section class="about__principles" aria-labelledby="about-principles-heading">
+                <h3 id="about-principles-heading" class="about__principles-heading">What Matters to Us</h3>
+                <dl class="about__principles-list">
+                  <div><dt>Clarity</dt><dd>Solutions should be easy for customers and businesses to understand.</dd></div>
+                  <div><dt>Usability</dt><dd>Every website or system should work well across real devices and real customer journeys.</dd></div>
+                  <div><dt>Maintainability</dt><dd>Digital solutions should remain practical to manage and improve over time.</dd></div>
+                  <div><dt>Appropriate Technology</dt><dd>We use technology that fits the problem instead of adding complexity for its own sake.</dd></div>
+                </dl>
               </section>
-
-              <!-- ===================================
-             WHAT WE BELIEVE
-        =================================== -->
-
-              <section
-                class="about__belief"
-                aria-labelledby="about-belief-heading"
-              >
-                <h4 id="about-belief-heading" class="about__subtitle">
-                  What We Believe
-                </h4>
-
-                <p class="about__text">
-                  We believe every business deserves a professional digital
-                  presence that builds trust, strengthens credibility, and
-                  creates opportunities for long-term success. By combining
-                  creativity, technology, and strategy, we create digital
-                  experiences that are visually compelling, user-focused, and
-                  results-driven.
-                </p>
-              </section>
-
-              <!-- ===================================
-             CALL TO ACTION
-        =================================== -->
-
-              <footer class="about__footer">
-                <a href="#contact" class="about__button about__button--primary">
-                  Let's Build Something Great
-                </a>
-              </footer>
-            </article>
+            </div>
+            <footer class="about__footer">
+              <a href="#contact" class="about__button">Discuss Your Project <span aria-hidden="true">&#8594;</span></a>
+            </footer>
           </div>
         </div>
       </section>
@@ -942,130 +898,45 @@
      OUR PROCESS
 =================================== -->
 
-      <section
-        id="process"
-        class="section process"
-        aria-labelledby="process-heading"
-      >
+      <section id="process" class="section process" aria-labelledby="process-heading">
         <div class="container">
-          <!-- ===================================
-         SECTION HEADER
-    =================================== -->
-
           <header class="process__header">
             <p class="process__tag">OUR PROCESS</p>
-
-            <h2 id="process-heading" class="process__heading">
-              From Idea to Launch — We've Got You Covered
-            </h2>
-
-            <p class="process__intro">
-              We believe every successful digital project begins with a clear
-              strategy and a collaborative partnership. Our streamlined process
-              ensures transparency, quality, and outstanding results from the
-              first conversation to long-term support.
-            </p>
-
-            <p class="process__promise">
-              Transparent communication, timely delivery, and exceptional
-              craftsmanship at every stage of your project.
-            </p>
+            <h2 id="process-heading" class="process__heading">From Business Need to Finished Solution</h2>
+            <p class="process__intro">We keep projects clear and structured from the first conversation to final delivery. Each stage helps define what needs to be built, what the business needs to provide, and what happens next.</p>
           </header>
-
-          <!-- ===================================
-         PROCESS STEPS
-    =================================== -->
-
-          <ol class="process__list">
-            <!-- ===================================
-           STEP 01
-      =================================== -->
-
+          <ol class="process__list" role="list">
             <li class="process__item">
               <article class="process__card">
-                <header class="process__card-header">
-                  <h3 class="process__title">Consultation &amp; Discovery</h3>
-                </header>
-
-                <p class="process__description">
-                  We take time to understand your business, goals, target
-                  audience, and challenges before recommending the right digital
-                  solution for your needs.
-                </p>
+                <span class="process__number" aria-hidden="true">01</span>
+                <h3 class="process__title">Discover</h3>
+                <p class="process__description">We begin by understanding your business, goals, customers, current challenges and what the project needs to achieve before recommending a solution.</p>
               </article>
             </li>
-
-            <!-- ===================================
-           STEP 02
-      =================================== -->
-
             <li class="process__item">
               <article class="process__card">
-                <header class="process__card-header">
-                  <h3 class="process__title">Strategy &amp; Design</h3>
-                </header>
-
-                <p class="process__description">
-                  We develop a clear project strategy and create modern,
-                  user-focused designs that reflect your brand and deliver an
-                  exceptional customer experience.
-                </p>
+                <span class="process__number" aria-hidden="true">02</span>
+                <h3 class="process__title">Plan</h3>
+                <p class="process__description">We define the scope, priorities, structure and agreed direction so both sides understand what will be delivered and how the project will move forward.</p>
               </article>
             </li>
-
-            <!-- ===================================
-           STEP 03
-      =================================== -->
-
             <li class="process__item">
               <article class="process__card">
-                <header class="process__card-header">
-                  <h3 class="process__title">
-                    Development &amp; Quality Assurance
-                  </h3>
-                </header>
-
-                <p class="process__description">
-                  Using modern technologies, we build secure, responsive, and
-                  high-performing digital solutions that are thoroughly tested
-                  before launch.
-                </p>
+                <span class="process__number" aria-hidden="true">03</span>
+                <h3 class="process__title">Build</h3>
+                <p class="process__description">We design and develop the agreed solution, checking usability, responsiveness and functionality as the work progresses.</p>
               </article>
             </li>
-
-            <!-- ===================================
-           STEP 04
-      =================================== -->
-
             <li class="process__item">
               <article class="process__card">
-                <header class="process__card-header">
-                  <h3 class="process__title">Launch, Support &amp; Growth</h3>
-                </header>
-
-                <p class="process__description">
-                  Once everything is ready, we launch your project and continue
-                  providing support, maintenance, and improvements to help your
-                  business grow with confidence.
-                </p>
+                <span class="process__number" aria-hidden="true">04</span>
+                <h3 class="process__title">Review &amp; Launch</h3>
+                <p class="process__description">You review the completed work, we make agreed refinements, then prepare the final solution for launch, delivery or handover.</p>
               </article>
             </li>
           </ol>
-
-          <!-- ===================================
-         SECTION FOOTER
-    =================================== -->
-
           <footer class="process__footer">
-            <p class="process__closing">
-              Every project is delivered with professionalism, attention to
-              detail, and a commitment to helping your business succeed in the
-              digital world.
-            </p>
-
-            <a href="#contact" class="process__button process__button--primary">
-              Start Your Project
-            </a>
+            <a href="#contact" class="process__button">Start Your Project <span aria-hidden="true">&#8594;</span></a>
           </footer>
         </div>
       </section>
@@ -1075,146 +946,51 @@
 
       <section id="why" class="section why" aria-labelledby="why-heading">
         <div class="container">
-          <!-- ===================================
-         SECTION HEADER
-    =================================== -->
-
           <header class="why__header">
             <p class="why__tag">WHY PARTNER WITH US</p>
-
-            <h2 id="why-heading" class="why__heading">
-              Build Your Digital Success with a Trusted Partner
-            </h2>
-
-            <p class="why__intro">
-              We combine creativity, technology, and strategic thinking to
-              deliver digital solutions that strengthen your brand, engage your
-              audience, and support long-term business growth.
-            </p>
-
-            <p class="why__promise">
-              Every project is delivered with quality, performance, and a
-              genuine commitment to your success.
-            </p>
+            <h2 id="why-heading" class="why__heading">A Practical Partner for Your Digital Projects</h2>
+            <p class="why__intro">We focus on understanding what your business actually needs, then build solutions around clear goals, realistic scope and practical delivery.</p>
           </header>
-
-          <!-- ===================================
-         BENEFITS
-    =================================== -->
-
           <div class="why__grid">
-            <!-- ===================================
-           FAST PERFORMANCE
-      =================================== -->
-
             <article class="why__card">
               <header class="why__card-header">
                 <div class="why__icon-wrapper">
-                  <span
-                    class="material-symbols-outlined why__icon"
-                    aria-hidden="true"
-                  >
-                    bolt
-                  </span>
+                  <svg class="why__icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a20 20 0 0 0 18 0M10 13h4"/></svg>
                 </div>
-
-                <h3 class="why__title">Fast Performance</h3>
+                <h3 class="why__title">Business-First Approach</h3>
               </header>
-
-              <p class="why__description">
-                We build fast, optimized websites and digital solutions that
-                deliver exceptional performance, improve user experience, and
-                support your business goals.
-              </p>
+              <p class="why__description">We begin with your business goals, customers and challenges before deciding what technology or solution makes sense.</p>
             </article>
-
-            <!-- ===================================
-           RESPONSIVE DESIGN
-      =================================== -->
-
             <article class="why__card">
               <header class="why__card-header">
                 <div class="why__icon-wrapper">
-                  <span
-                    class="material-symbols-outlined why__icon"
-                    aria-hidden="true"
-                  >
-                    devices
-                  </span>
+                  <svg class="why__icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3v4m0 4v10M12 3v10m0 4v4M20 3v4m0 4v10M1 7h6v4H1zM9 13h6v4H9zM17 7h6v4h-6z"/></svg>
                 </div>
-
-                <h3 class="why__title">Responsive Design</h3>
+                <h3 class="why__title">Solutions That Fit</h3>
               </header>
-
-              <p class="why__description">
-                Every website is carefully designed to provide a seamless
-                experience across desktops, tablets, and smartphones.
-              </p>
+              <p class="why__description">We define the scope and functionality around what your business actually needs, avoiding unnecessary complexity and features that add little value.</p>
             </article>
-
-            <!-- ===================================
-           TAILORED SOLUTIONS
-      =================================== -->
-
             <article class="why__card">
               <header class="why__card-header">
                 <div class="why__icon-wrapper">
-                  <span
-                    class="material-symbols-outlined why__icon"
-                    aria-hidden="true"
-                  >
-                    tune
-                  </span>
+                  <svg class="why__icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 14H7l-4 4V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-2Z"/><path d="M8 18h9l4 3V10a2 2 0 0 0-2-2"/></svg>
                 </div>
-
-                <h3 class="why__title">Tailored Solutions</h3>
+                <h3 class="why__title">Clear Collaboration</h3>
               </header>
-
-              <p class="why__description">
-                We develop customized digital solutions that reflect your brand,
-                address your unique challenges, and support long-term growth.
-              </p>
+              <p class="why__description">You know what is being built, what we need from you and what happens next, with clear communication and review points throughout the project.</p>
             </article>
-
-            <!-- ===================================
-           RELIABLE SUPPORT
-      =================================== -->
-
             <article class="why__card">
               <header class="why__card-header">
                 <div class="why__icon-wrapper">
-                  <span
-                    class="material-symbols-outlined why__icon"
-                    aria-hidden="true"
-                  >
-                    support_agent
-                  </span>
+                  <svg class="why__icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m7 12 3 3 7-7"/></svg>
                 </div>
-
-                <h3 class="why__title">Reliable Support</h3>
+                <h3 class="why__title">Practical Delivery</h3>
               </header>
-
-              <p class="why__description">
-                Our partnership doesn't end at launch. We provide dependable
-                support, maintenance, and continuous improvements to keep your
-                business moving forward.
-              </p>
+              <p class="why__description">We focus on usable, maintainable solutions with appropriate testing, clear review and a straightforward handover when the work is complete.</p>
             </article>
           </div>
-
-          <!-- ===================================
-         SECTION FOOTER
-    =================================== -->
-
           <footer class="why__footer">
-            <p class="why__closing">
-              Let's create digital solutions that help your business stand out,
-              connect with customers, and achieve lasting success.
-            </p>
-
-            <a href="#contact" class="why__button why__button--primary">
-              Start Your Project
-            </a>
+            <a href="#contact" class="why__button">Start Your Project <span class="why__button-arrow" aria-hidden="true">&#8594;</span></a>
           </footer>
         </div>
       </section>
@@ -1224,354 +1000,134 @@
 
       <section id="faq" class="section faq" aria-labelledby="faq-heading">
         <div class="container">
-          <!-- ===================================
-         SECTION HEADER
-    =================================== -->
-
           <header class="faq__header">
             <p class="faq__tag">FREQUENTLY ASKED QUESTIONS</p>
-
-            <h2 id="faq-heading" class="faq__heading">
-              Everything You Need to Know
-            </h2>
-
-            <p class="faq__intro">
-              Have questions? We've answered the most common ones about our
-              services, process, timelines, pricing, and ongoing support to help
-              you make an informed decision.
-            </p>
+            <h2 id="faq-heading" class="faq__heading">Questions Before Starting a Project</h2>
+            <p class="faq__intro">Here are answers to some of the practical questions businesses often have before starting a website, digital system or other project with Elevate Business Solutions.</p>
           </header>
-
-          <!-- ===================================
-         FAQ LIST
-    =================================== -->
-
+          <!-- Answers remain readable until the accordion is successfully initialized. -->
           <ul class="faq__list">
-            <!-- ===================================
-           FAQ ITEM 01
-      =================================== -->
-
-            <li class="faq__item">
+            <li class="faq__item faq__item--active">
               <article class="faq__card">
                 <h3 class="faq__question">
-                  <button
-                    class="faq__button"
-                    type="button"
-                    id="faq-question-1"
-                    aria-expanded="true"
-                    aria-controls="faq-answer-1"
-                  >
-                    <span class="faq__question-text">
-                      How long does a typical project take?
-                    </span>
-
-                    <span
-                      class="faq__icon material-symbols-outlined"
-                      aria-hidden="true"
-                    >
-                      remove
-                    </span>
+                  <button class="faq__button" type="button" id="faq-question-1" aria-expanded="true" aria-controls="faq-answer-1" disabled>
+                    <span class="faq__question-text">How much does a website or digital project cost?</span>
+                    <span class="faq__icon" aria-hidden="true"></span>
                   </button>
                 </h3>
-
-                <div
-                  id="faq-answer-1"
-                  class="faq__answer"
-                  role="region"
-                  aria-labelledby="faq-question-1"
-                >
+                <div id="faq-answer-1" class="faq__answer" role="region" aria-labelledby="faq-question-1">
                   <div class="faq__content">
-                    <p class="faq__text">
-                      Most projects are completed within two to six weeks,
-                      depending on the scope, features, and overall project
-                      requirements.
-                    </p>
+                    <p class="faq__text">Pricing depends on the scope of the project, the number and type of pages, required functionality, integrations, content needs and any ongoing requirements. After discussing what your business needs, we provide a clear quotation based on the agreed scope.</p>
                   </div>
                 </div>
               </article>
             </li>
-
-            <!-- ===================================
-           FAQ ITEM 02
-      =================================== -->
-
-            <li class="faq__item">
+            <li class="faq__item faq__item--active">
               <article class="faq__card">
                 <h3 class="faq__question">
-                  <button
-                    class="faq__button"
-                    type="button"
-                    id="faq-question-2"
-                    aria-expanded="false"
-                    aria-controls="faq-answer-2"
-                  >
-                    <span class="faq__question-text">
-                      How much does a website cost?
-                    </span>
-
-                    <span
-                      class="faq__icon material-symbols-outlined"
-                      aria-hidden="true"
-                    >
-                      add
-                    </span>
+                  <button class="faq__button" type="button" id="faq-question-2" aria-expanded="true" aria-controls="faq-answer-2" disabled>
+                    <span class="faq__question-text">How long will my project take?</span>
+                    <span class="faq__icon" aria-hidden="true"></span>
                   </button>
                 </h3>
-
-                <div
-                  id="faq-answer-2"
-                  class="faq__answer"
-                  role="region"
-                  aria-labelledby="faq-question-2"
-                  hidden
-                >
+                <div id="faq-answer-2" class="faq__answer" role="region" aria-labelledby="faq-question-2">
                   <div class="faq__content">
-                    <p class="faq__text">
-                      Every project is unique. Pricing depends on your goals,
-                      required features, and project complexity. We'll provide a
-                      personalized quotation after discussing your needs.
-                    </p>
+                    <p class="faq__text">A straightforward business website may take around two to six weeks, depending on the scope, content readiness, feedback and approvals. Larger web applications, integrations or more complex digital projects may require additional time, which will be discussed during planning.</p>
                   </div>
                 </div>
               </article>
             </li>
-
-            <!-- ===================================
-           FAQ ITEM 03
-      =================================== -->
-
-            <li class="faq__item">
+            <li class="faq__item faq__item--active">
               <article class="faq__card">
                 <h3 class="faq__question">
-                  <button
-                    class="faq__button"
-                    type="button"
-                    id="faq-question-3"
-                    aria-expanded="false"
-                    aria-controls="faq-answer-3"
-                  >
-                    <span class="faq__question-text">
-                      Do you redesign existing websites?
-                    </span>
-
-                    <span
-                      class="faq__icon material-symbols-outlined"
-                      aria-hidden="true"
-                    >
-                      add
-                    </span>
+                  <button class="faq__button" type="button" id="faq-question-3" aria-expanded="true" aria-controls="faq-answer-3" disabled>
+                    <span class="faq__question-text">What will I need to provide for the project?</span>
+                    <span class="faq__icon" aria-hidden="true"></span>
                   </button>
                 </h3>
-
-                <div
-                  id="faq-answer-3"
-                  class="faq__answer"
-                  role="region"
-                  aria-labelledby="faq-question-3"
-                  hidden
-                >
+                <div id="faq-answer-3" class="faq__answer" role="region" aria-labelledby="faq-question-3">
                   <div class="faq__content">
-                    <p class="faq__text">
-                      Yes. We modernize existing websites to improve design,
-                      performance, accessibility, user experience, and overall
-                      business impact.
-                    </p>
+                    <p class="faq__text">This depends on the project, but we may need business information, written content, logos and brand assets, images, access to existing platforms and timely feedback or approvals. We will clarify what is needed before and during the project.</p>
                   </div>
                 </div>
               </article>
             </li>
-
-            <!-- ===================================
-           FAQ ITEM 04
-      =================================== -->
-
-            <li class="faq__item">
+            <li class="faq__item faq__item--active">
               <article class="faq__card">
                 <h3 class="faq__question">
-                  <button
-                    class="faq__button"
-                    type="button"
-                    id="faq-question-4"
-                    aria-expanded="false"
-                    aria-controls="faq-answer-4"
-                  >
-                    <span class="faq__question-text">
-                      Will my website work on all devices?
-                    </span>
-
-                    <span
-                      class="faq__icon material-symbols-outlined"
-                      aria-hidden="true"
-                    >
-                      add
-                    </span>
+                  <button class="faq__button" type="button" id="faq-question-4" aria-expanded="true" aria-controls="faq-answer-4" disabled>
+                    <span class="faq__question-text">Can Elevate Business Solutions redesign my existing website?</span>
+                    <span class="faq__icon" aria-hidden="true"></span>
                   </button>
                 </h3>
-
-                <div
-                  id="faq-answer-4"
-                  class="faq__answer"
-                  role="region"
-                  aria-labelledby="faq-question-4"
-                  hidden
-                >
+                <div id="faq-answer-4" class="faq__answer" role="region" aria-labelledby="faq-question-4">
                   <div class="faq__content">
-                    <p class="faq__text">
-                      Absolutely. Every website we build is fully responsive and
-                      optimized for desktops, tablets, and smartphones.
-                    </p>
+                    <p class="faq__text">Yes. We can review an existing website and improve its design, structure, mobile experience, accessibility, performance and overall usability based on the needs of the business.</p>
                   </div>
                 </div>
               </article>
             </li>
-
-            <!-- ===================================
-           FAQ ITEM 05
-      =================================== -->
-
-            <li class="faq__item">
+            <li class="faq__item faq__item--active">
               <article class="faq__card">
                 <h3 class="faq__question">
-                  <button
-                    class="faq__button"
-                    type="button"
-                    id="faq-question-5"
-                    aria-expanded="false"
-                    aria-controls="faq-answer-5"
-                  >
-                    <span class="faq__question-text">
-                      Do you provide maintenance and support?
-                    </span>
-
-                    <span
-                      class="faq__icon material-symbols-outlined"
-                      aria-hidden="true"
-                    >
-                      add
-                    </span>
+                  <button class="faq__button" type="button" id="faq-question-5" aria-expanded="true" aria-controls="faq-answer-5" disabled>
+                    <span class="faq__question-text">Will my website work on phones, tablets and desktops?</span>
+                    <span class="faq__icon" aria-hidden="true"></span>
                   </button>
                 </h3>
-
-                <div
-                  id="faq-answer-5"
-                  class="faq__answer"
-                  role="region"
-                  aria-labelledby="faq-question-5"
-                  hidden
-                >
+                <div id="faq-answer-5" class="faq__answer" role="region" aria-labelledby="faq-question-5">
                   <div class="faq__content">
-                    <p class="faq__text">
-                      Yes. We offer ongoing maintenance, updates, security
-                      improvements, performance optimization, and technical
-                      support after your project goes live.
-                    </p>
+                    <p class="faq__text">Yes. Websites are built with responsive layouts so they adapt to common phone, tablet and desktop screen sizes and remain usable across modern devices.</p>
                   </div>
                 </div>
               </article>
             </li>
-
-            <!-- ===================================
-           FAQ ITEM 06
-      =================================== -->
-
-            <li class="faq__item">
+            <li class="faq__item faq__item--active">
               <article class="faq__card">
                 <h3 class="faq__question">
-                  <button
-                    class="faq__button"
-                    type="button"
-                    id="faq-question-6"
-                    aria-expanded="false"
-                    aria-controls="faq-answer-6"
-                  >
-                    <span class="faq__question-text">
-                      Can you help with branding and digital solutions?
-                    </span>
-
-                    <span
-                      class="faq__icon material-symbols-outlined"
-                      aria-hidden="true"
-                    >
-                      add
-                    </span>
+                  <button class="faq__button" type="button" id="faq-question-6" aria-expanded="true" aria-controls="faq-answer-6" disabled>
+                    <span class="faq__question-text">Can Elevate Business Solutions build business systems or digital tools beyond a website?</span>
+                    <span class="faq__icon" aria-hidden="true"></span>
                   </button>
                 </h3>
-
-                <div
-                  id="faq-answer-6"
-                  class="faq__answer"
-                  role="region"
-                  aria-labelledby="faq-question-6"
-                  hidden
-                >
+                <div id="faq-answer-6" class="faq__answer" role="region" aria-labelledby="faq-question-6">
                   <div class="faq__content">
-                    <p class="faq__text">
-                      Yes. We provide branding, web design, web applications,
-                      and tailored digital solutions that help businesses build
-                      a strong and professional online presence.
-                    </p>
+                    <p class="faq__text">Yes. Depending on the business need, we can build web applications and digital tools such as dashboards, booking workflows, enquiry systems, internal tools and other tailored solutions designed around specific processes.</p>
                   </div>
                 </div>
               </article>
             </li>
-
-            <!-- ===================================
-           FAQ ITEM 07
-      =================================== -->
-
-            <li class="faq__item">
+            <li class="faq__item faq__item--active">
               <article class="faq__card">
                 <h3 class="faq__question">
-                  <button
-                    class="faq__button"
-                    type="button"
-                    id="faq-question-7"
-                    aria-expanded="false"
-                    aria-controls="faq-answer-7"
-                  >
-                    <span class="faq__question-text">
-                      How do we get started?
-                    </span>
-
-                    <span
-                      class="faq__icon material-symbols-outlined"
-                      aria-hidden="true"
-                    >
-                      add
-                    </span>
+                  <button class="faq__button" type="button" id="faq-question-7" aria-expanded="true" aria-controls="faq-answer-7" disabled>
+                    <span class="faq__question-text">Is maintenance or support available after launch?</span>
+                    <span class="faq__icon" aria-hidden="true"></span>
                   </button>
                 </h3>
-
-                <div
-                  id="faq-answer-7"
-                  class="faq__answer"
-                  role="region"
-                  aria-labelledby="faq-question-7"
-                  hidden
-                >
+                <div id="faq-answer-7" class="faq__answer" role="region" aria-labelledby="faq-question-7">
                   <div class="faq__content">
-                    <p class="faq__text">
-                      Simply contact us to discuss your goals. We'll understand
-                      your requirements, recommend the best solution, and guide
-                      you through every stage of your project.
-                    </p>
+                    <p class="faq__text">Yes. Maintenance, updates, performance improvements and technical support can be arranged based on the needs of the project. The scope and duration of any ongoing support are agreed separately rather than being automatically included with every project.</p>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="faq__item faq__item--active">
+              <article class="faq__card">
+                <h3 class="faq__question">
+                  <button class="faq__button" type="button" id="faq-question-8" aria-expanded="true" aria-controls="faq-answer-8" disabled>
+                    <span class="faq__question-text">How do I start a project with Elevate Business Solutions?</span>
+                    <span class="faq__icon" aria-hidden="true"></span>
+                  </button>
+                </h3>
+                <div id="faq-answer-8" class="faq__answer" role="region" aria-labelledby="faq-question-8">
+                  <div class="faq__content">
+                    <p class="faq__text">Start by contacting us and briefly describing your business, what you need and the problem you want to solve. We will discuss the requirements, clarify the scope and recommend the most appropriate next step.</p>
                   </div>
                 </div>
               </article>
             </li>
           </ul>
-
-          <!-- ===================================
-         SECTION FOOTER
-    =================================== -->
-
-          <footer class="faq__footer">
-            <p class="faq__closing">
-              We hope these answers have given you a clear understanding of how
-              we work. Every business is unique, and we're always happy to
-              discuss your goals and recommend the right digital solution.
-            </p>
-          </footer>
         </div>
       </section>
       <!-- ===================================
@@ -1590,28 +1146,16 @@
       =================================== -->
 
             <header class="cta__header">
-              <p class="cta__tag">START YOUR DIGITAL JOURNEY</p>
+              <p class="cta__tag">START A PROJECT</p>
 
-              <h2 id="cta-heading" class="cta__heading">
-                Ready to Elevate Your Business?
-              </h2>
+              <h2 id="cta-heading" class="cta__heading">Let’s Discuss What Your Business Needs</h2>
 
-              <p class="cta__intro">
-                Whether you need a professional website, a custom web
-                application, or a complete branding solution, we're here to help
-                turn your ideas into purposeful digital solutions.
-              </p>
+              <p class="cta__intro">Whether you need a website, web application, business system, brand identity or another digital solution, we can help you define the right approach and build around your actual business needs.</p>
             </header>
 
             <!-- ===================================
            CTA MESSAGE
       =================================== -->
-
-            <p class="cta__message">
-              Take the next step toward strengthening your online presence.
-              Let's discuss your goals and find the right digital solution for
-              your business.
-            </p>
 
             <!-- ===================================
            CTA ACTIONS
@@ -1619,12 +1163,12 @@
 
             <nav class="cta__actions" aria-label="Call to action">
               <a href="#contact" class="cta__button cta__button--primary">
-                <span>Contact Us</span>
+                <span>Discuss Your Project</span>
                 <span class="cta__button-icon" aria-hidden="true">→</span>
               </a>
 
-              <a href="#services" class="cta__button cta__button--secondary">
-                <span>Explore Our Services</span>
+              <a href="https://wa.me/256706712880" class="cta__button cta__button--secondary" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp with Elevate Business Solutions">
+                <span>Chat on WhatsApp</span>
                 <span class="cta__button-icon" aria-hidden="true">→</span>
               </a>
             </nav>
@@ -1648,16 +1192,9 @@
           <header class="contact__header">
             <p class="contact__tag">CONTACT US</p>
 
-            <h2 id="contact-heading" class="contact__heading">
-              Let's Build Something Great Together
-            </h2>
+            <h2 id="contact-heading" class="contact__heading">Tell Us About Your Project</h2>
 
-            <p class="contact__intro">
-              Have a project in mind or need a professional website? We'd love
-              to hear from you. Tell us about your goals and let's discuss how
-              Elevate Business Solutions can help strengthen your digital
-              presence.
-            </p>
+            <p class="contact__intro">Share what your business needs, what you are trying to improve and any ideas you already have. We’ll review the details and discuss the most appropriate next step with you.</p>
           </header>
 
           <!-- =====================================
@@ -1692,12 +1229,7 @@
                   <!-- EMAIL -->
 
                   <li class="contact__item">
-                    <span
-                      class="material-symbols-outlined contact__icon"
-                      aria-hidden="true"
-                    >
-                      mail
-                    </span>
+                    <span class="contact__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></span>
 
                     <div class="contact__details">
                       <strong class="contact__label"> Email </strong>
@@ -1714,12 +1246,7 @@
                   <!-- PHONE -->
 
                   <li class="contact__item">
-                    <span
-                      class="material-symbols-outlined contact__icon"
-                      aria-hidden="true"
-                    >
-                      call
-                    </span>
+                    <span class="contact__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2-2-5Z"/></svg></span>
 
                     <div class="contact__details">
                       <strong class="contact__label"> Phone </strong>
@@ -1730,15 +1257,18 @@
                     </div>
                   </li>
 
+                  <li class="contact__item">
+                    <span class="contact__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg></span>
+                    <div class="contact__details">
+                      <strong class="contact__label">WhatsApp</strong>
+                      <a href="https://wa.me/256706712880" class="contact__link" target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a>
+                    </div>
+                  </li>
+
                   <!-- LOCATION -->
 
                   <li class="contact__item">
-                    <span
-                      class="material-symbols-outlined contact__icon"
-                      aria-hidden="true"
-                    >
-                      location_on
-                    </span>
+                    <span class="contact__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
 
                     <div class="contact__details">
                       <strong class="contact__label"> Location </strong>
@@ -1750,12 +1280,7 @@
                   <!-- BUSINESS HOURS -->
 
                   <li class="contact__item">
-                    <span
-                      class="material-symbols-outlined contact__icon"
-                      aria-hidden="true"
-                    >
-                      schedule
-                    </span>
+                    <span class="contact__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
 
                     <div class="contact__details">
                       <strong class="contact__label"> Business Hours </strong>
@@ -1784,20 +1309,18 @@
                   Tell Us About Your Project
                 </h3>
 
-                <p class="contact__form-intro">
-                  Share a few details about what you're looking to build. We'll
-                  review your enquiry and get back to you.
-                </p>
+                <p class="contact__form-intro">Complete the form below with a few details about your project. Required fields are marked, and your phone number is optional.</p>
               </header>
 
+              <p class="contact__hint">Fields marked * are required.</p>
               <form
                 id="contact-form"
                 class="contact__form"
                 name="contact"
+                action="/thank-you.html"
                 method="POST"
                 data-netlify="true"
                 data-netlify-honeypot="bot-field"
-                novalidate
               >
                 <input type="hidden" name="form-name" value="contact" />
 
@@ -1820,9 +1343,7 @@
                   <!-- FULL NAME -->
 
                   <div class="contact__field">
-                    <label for="full-name" class="contact__label">
-                      Full Name
-                    </label>
+                    <label for="full-name" class="contact__label">Full Name <span aria-hidden="true">*</span></label>
 
                     <input
                       type="text"
@@ -1847,9 +1368,7 @@
                   <!-- EMAIL -->
 
                   <div class="contact__field">
-                    <label for="email" class="contact__label">
-                      Email Address
-                    </label>
+                    <label for="email" class="contact__label">Email Address <span aria-hidden="true">*</span></label>
 
                     <input
                       type="email"
@@ -1874,7 +1393,7 @@
 
                   <div class="contact__field">
                     <label for="phone" class="contact__label">
-                      Phone Number
+                      Phone Number (Optional)
                     </label>
 
                     <input
@@ -1898,9 +1417,7 @@
                   <!-- SERVICE -->
 
                   <div class="contact__field">
-                    <label for="service" class="contact__label">
-                      Service Required
-                    </label>
+                    <label for="service" class="contact__label">Project Type <span aria-hidden="true">*</span></label>
 
                     <select
                       id="service"
@@ -1909,18 +1426,12 @@
                       required
                       aria-describedby="service-error"
                     >
-                      <option value="">Select a service</option>
-
+                      <option value="">Select a project type</option>
                       <option value="web-design">Web Design</option>
-
+                      <option value="website-redesign">Website Redesign</option>
                       <option value="web-applications">Web Applications</option>
-
+                      <option value="digital-solutions">Business Systems / Digital Solutions</option>
                       <option value="brand-identity">Brand Identity</option>
-
-                      <option value="digital-solutions">
-                        Digital Solutions
-                      </option>
-
                       <option value="other">Other</option>
                     </select>
                     <p
@@ -1934,19 +1445,19 @@
                   <!-- PROJECT DETAILS -->
 
                   <div class="contact__field">
-                    <label for="message" class="contact__label">
-                      Project Details
-                    </label>
+                    <label for="message" class="contact__label">Project Details <span aria-hidden="true">*</span></label>
 
+                    <p id="message-hint" class="contact__hint">Please include at least 10 characters (maximum 2,000).</p>
                     <textarea
                       id="message"
                       name="message"
                       class="contact__textarea"
                       rows="6"
                       maxlength="2000"
-                      placeholder="Tell us about your project..."
+                      placeholder="Tell us what you need, what your business does, and what you would like the project to help you achieve."
+                      minlength="10"
                       required
-                      aria-describedby="message-error"
+                      aria-describedby="message-hint message-error"
                     ></textarea>
                     <p
                       id="message-error"
@@ -1966,6 +1477,7 @@
 
                   <!-- SUBMIT -->
 
+                  <p class="contact__privacy">We’ll use the information you provide to respond to your enquiry. See our <a href="privacy-policy.html">Privacy Policy</a> for more information.</p>
                   <div class="contact__actions">
                     <button type="submit" class="contact__button">
                       <span> Send Message </span>
@@ -1977,6 +1489,7 @@
                   </div>
                 </fieldset>
               </form>
+              <p id="contact-status" class="contact__status" role="status" aria-live="polite" aria-atomic="true"></p>
             </section>
           </div>
         </div>
@@ -2005,21 +1518,21 @@
               aria-label="Elevate Business Solutions — Home"
             >
               <img
-                src="images/logo-white.svg"
+                src="images/logo.avif"
                 alt="Elevate Business Solutions"
-                width="180"
-                height="60"
+                width="1080"
+                height="474"
               />
             </a>
 
             <h2 id="footer-brand-heading" class="footer__heading">
-              Elevating Businesses Through Smart Digital Solutions
+              Practical Digital Solutions for Growing Businesses
             </h2>
 
             <p class="footer__description">
-              We empower businesses with professional digital solutions designed
-              to build credibility, strengthen their online presence, and
-              support sustainable growth.
+              We build websites, web applications, business systems, brand identities and
+              digital solutions around real business needs—helping businesses improve how
+              they connect with customers and manage their work.
             </p>
           </section>
 
@@ -2111,25 +1624,19 @@
                 href="mailto:hello@elevatebusinesssolutions.dev"
                 class="footer__contact-link"
               >
-                <span class="material-symbols-outlined" aria-hidden="true">
-                  mail
-                </span>
+                <span class="footer__contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></span>
 
                 <span> hello@elevatebusinesssolutions.dev </span>
               </a>
 
               <a href="tel:+256706712880" class="footer__contact-link">
-                <span class="material-symbols-outlined" aria-hidden="true">
-                  phone
-                </span>
+                <span class="footer__contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg></span>
 
                 <span> +256 706 712 880 </span>
               </a>
 
               <span class="footer__contact-text">
-                <span class="material-symbols-outlined" aria-hidden="true">
-                  location_on
-                </span>
+                <span class="footer__contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
 
                 <span> Kampala, Uganda </span>
               </span>
@@ -2141,17 +1648,6 @@
             <h3 class="footer__social-title">Follow Us</h3>
 
             <nav class="footer__social" aria-label="Social media">
-              <!-- LINKEDIN -->
-
-              <!--<a
-                href="YOUR_LINKEDIN_PROFILE_URL"
-                class="footer__social-link"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Elevate Business Solutions on LinkedIn"
-              >
-                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
-              </a>-->
 
               <!-- FACEBOOK -->
 
@@ -2162,7 +1658,7 @@
                 rel="noopener noreferrer"
                 aria-label="Elevate Business Solutions on Facebook"
               >
-                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14 22v-9h3l.5-4H14V6.5c0-1.2.4-2 2-2H18V1.2A27 27 0 0 0 15 1c-3 0-5 1.8-5 5V9H7v4h3v9Z"/></svg>
               </a>
 
               <!-- INSTAGRAM -->
@@ -2174,7 +1670,7 @@
                 rel="noopener noreferrer"
                 aria-label="Elevate Business Solutions on Instagram"
               >
-                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
               </a>
 
               <!-- X -->
@@ -2186,7 +1682,7 @@
                 rel="noopener noreferrer"
                 aria-label="Elevate Business Solutions on X"
               >
-                <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l7.3-8.5L1.9 2h6.5l4.5 6.7L18.9 2Zm-1.1 18h1.7L7.5 3.9H5.7L17.8 20Z"/></svg>
               </a>
 
               <!-- GITHUB -->
@@ -2198,7 +1694,7 @@
                 rel="noopener noreferrer"
                 aria-label="Elevate Business Solutions on GitHub"
               >
-                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .8a11.2 11.2 0 0 0-3.5 21.8c.6.1.8-.2.8-.5v-2.2c-3.2.7-3.8-1.4-3.8-1.4-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.7 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.6-.3-5.2-1.3-5.2-5.6 0-1.2.4-2.2 1.2-3-.1-.3-.5-1.5.1-3 0 0 1-.3 3.1 1.2a10.7 10.7 0 0 1 5.7 0c2.2-1.5 3.1-1.2 3.1-1.2.6 1.5.2 2.7.1 3 .8.8 1.2 1.8 1.2 3 0 4.3-2.6 5.3-5.2 5.6.4.4.8 1 .8 2.1v3.2c0 .3.2.6.8.5A11.2 11.2 0 0 0 12 .8Z"/></svg>
               </a>
             </nav>
           </section>
@@ -2213,16 +1709,6 @@
 
           <p class="footer__copyright">
             &copy; 2026 Elevate Business Solutions. All rights reserved.
-          </p>
-
-          <!-- DESIGN CREDIT -->
-
-          <p class="footer__credit">
-            Designed by
-
-            <a href="#home" class="footer__credit-link">
-              Elevate Business Solutions
-            </a>
           </p>
 
           <!-- LEGAL NAVIGATION -->
@@ -2243,8 +1729,8 @@
         </div>
       </div>
     </footer>
-    <!-- WhatsApp Floating Button -->
-    <a
+    <div class="floating-controls" role="group" aria-label="Quick actions">
+      <a
       id="whatsappBtn"
       href="https://wa.me/256706712880"
       class="whatsapp-float"
@@ -2258,11 +1744,12 @@
         />
       </svg>
     </a>
-    <a href="#top" id="bckToTop" class="back-to-top" aria-label="Back to top ">
-      <span class="material-symbols-outlined" aria-hidden="true">
-        keyboard_arrow_up
-      </span>
-    </a>
+      <button type="button" id="bckToTop" class="back-to-top" aria-label="Back to top" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="m6 14 6-6 6 6" />
+        </svg>
+      </button>
+    </div>
 
     <script src="js/main.min.js" defer></script>
   </body>

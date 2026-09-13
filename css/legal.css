@@ -1,5 +1,5 @@
 /*==================================================
-  EBS — LEGAL PAGES
+  Elevate Business Solutions — LEGAL PAGES
   Privacy Policy & Terms of Service
 ==================================================*/
 
@@ -25,7 +25,7 @@
   top: 1rem;
   left: 1rem;
 
-  z-index: 9999;
+  z-index: 10;
 
   padding: 0.75rem 1rem;
 
@@ -96,9 +96,14 @@
   transition: color var(--transition);
 }
 
-.legal-page__logo:hover,
 .legal-page__logo:focus-visible {
   color: var(--color-primary);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .legal-page__logo:hover {
+    color: var(--color-primary);
+  }
 }
 
 /*==================================================
@@ -125,15 +130,22 @@
     transform var(--transition);
 }
 
-.legal-page__back-link:hover,
 .legal-page__back-link:focus-visible {
   color: var(--color-primary);
-
-  transform: translateX(-0.2rem);
 }
 
-.legal-page__back-link .material-symbols-outlined {
-  font-size: 1.25rem;
+@media (hover: hover) and (pointer: fine) {
+  .legal-page__back-link:hover {
+    color: var(--color-primary);
+
+    transform: translateX(-0.2rem);
+  }
+}
+
+.legal-page__back-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: none;
 }
 
 /*==================================================
@@ -362,11 +374,16 @@
     transform var(--transition);
 }
 
-.legal-page__contact-link:hover,
 .legal-page__contact-link:focus-visible {
   color: var(--color-primary-dark);
+}
 
-  transform: translateX(0.2rem);
+@media (hover: hover) and (pointer: fine) {
+  .legal-page__contact-link:hover {
+    color: var(--color-primary-dark);
+
+    transform: translateX(0.2rem);
+  }
 }
 
 /*==================================================
@@ -441,9 +458,14 @@
   transition: color var(--transition);
 }
 
-.legal-page__legal-nav a:hover,
 .legal-page__legal-nav a:focus-visible {
   color: var(--color-primary-light, #60a5fa);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .legal-page__legal-nav a:hover {
+    color: var(--color-primary-light, #60a5fa);
+  }
 }
 
 .legal-page__legal-nav a[aria-current="page"] {
@@ -457,9 +479,29 @@
 ==================================================*/
 
 .legal-page a:focus-visible {
-  outline: 3px solid rgba(37, 99, 235, 0.4);
+  outline: 3px solid var(--color-heading, #0f172a);
 
   outline-offset: 4px;
+}
+
+.legal-page__footer a:focus-visible {
+  outline-color: #60a5fa;
+}
+
+/* Standalone actions receive larger targets without enlarging paragraph links. */
+.legal-page__logo,
+.legal-page__back-link,
+.legal-page__contact-link,
+.legal-page__legal-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.legal-page__text a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  overflow-wrap: anywhere;
 }
 
 /*==================================================
@@ -467,16 +509,20 @@
 ==================================================*/
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
   .legal-page *,
   .legal-page *::before,
   .legal-page *::after {
-    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
 
-    transition-duration: 0.01ms !important;
-
-    animation-duration: 0.01ms !important;
-
-    animation-iteration-count: 1 !important;
+  .legal-page__back-link,
+  .legal-page__contact-link {
+    transform: none !important;
   }
 }
 
@@ -512,6 +558,10 @@
   .legal-page__header-container {
     width: min(calc(100% - 2rem), var(--container-width));
 
+    flex-wrap: wrap;
+
+    padding-block: 0.75rem;
+
     min-height: 4.5rem;
 
     gap: 1rem;
@@ -525,8 +575,9 @@
     font-size: 0.875rem;
   }
 
-  .legal-page__back-link .material-symbols-outlined {
-    font-size: 1.1rem;
+  .legal-page__back-icon {
+    width: 1.1rem;
+    height: 1.1rem;
   }
 
   .legal-page__main {

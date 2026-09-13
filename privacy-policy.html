@@ -27,32 +27,19 @@
        GLOBAL STYLES
   ====================================== -->
 
-    <link rel="stylesheet" href="css/style.min.css" />
+    <link rel="stylesheet" href="/css/style.min.css" />
 
-    <link rel="stylesheet" href="css/legal.min.css" />
-
-    <!-- =====================================
-       ICONS
-  ====================================== -->
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="/css/legal.min.css" />
 
     <!-- Favicon -->
-    <link rel="icon" href="images/favicon.ico" sizes="any" />
+    <link rel="icon" href="/images/favicon.ico" sizes="any" />
 
-    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
 
     <link
       rel="apple-touch-icon"
       sizes="180x180"
-      href="images/apple-touch-icon.png"
+      href="/images/apple-touch-icon.png"
     />
   </head>
 
@@ -70,17 +57,17 @@
     <header class="legal-page__header">
       <div class="legal-page__header-container">
         <a
-          href="index.html"
+          href="/"
           class="legal-page__logo"
           aria-label="Elevate Business Solutions — Home"
         >
           Elevate Business Solutions
         </a>
 
-        <a href="index.html" class="legal-page__back-link">
-          <span class="material-symbols-outlined" aria-hidden="true">
-            arrow_back
-          </span>
+        <a href="/" class="legal-page__back-link">
+          <svg class="legal-page__back-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="m12 5-7 7 7 7M5 12h14" />
+          </svg>
 
           <span> Back to Website </span>
         </a>
@@ -91,7 +78,7 @@
        MAIN
   ====================================== -->
 
-    <main id="main-content" class="legal-page__main">
+    <main id="main-content" class="legal-page__main" tabindex="-1">
       <!-- =====================================
          PAGE INTRODUCTION
     ====================================== -->
@@ -110,7 +97,7 @@
         <p class="legal-page__updated">
           Last updated:
 
-          <time datetime="2026-08-09"> August 9, 2026 </time>
+          <time datetime="2026-09-13"> September 13, 2026 </time>
         </p>
       </header>
 
@@ -125,9 +112,16 @@
           <h2 class="legal-page__heading">1. Information We Collect</h2>
 
           <p class="legal-page__text">
-            When you contact Elevate Business Solutions or submit an enquiry
-            through our website, we may collect information such as your name,
-            email address, phone number, and project details.
+            When you contact Elevate Business Solutions or submit an enquiry, we
+            collect information you voluntarily provide, such as your name, email
+            address, phone number where provided, selected service or project type,
+            project or enquiry details, and other information included in your
+            message.
+          </p>
+
+          <p class="legal-page__text">
+            Hosting or infrastructure providers may automatically process limited
+            technical information necessary to deliver, secure or operate the website.
           </p>
         </section>
 
@@ -137,9 +131,10 @@
           <h2 class="legal-page__heading">2. How We Use Your Information</h2>
 
           <p class="legal-page__text">
-            We may use the information you provide to respond to enquiries,
-            communicate with you about requested services, understand project
-            requirements, and provide or improve our services.
+            We use the information provided to respond to enquiries, communicate about
+            requested services, understand project requirements, and provide or
+            improve our services. Information may also be used to detect spam or
+            abusive submissions and protect the website and enquiry process.
           </p>
         </section>
 
@@ -150,22 +145,30 @@
 
           <p class="legal-page__text">
             We do not sell or rent your personal information. Information may be
-            shared with trusted service providers where reasonably necessary to
-            operate our website, process enquiries, or deliver requested
-            services.
+            shared with service providers only where reasonably necessary to support
+            website operation, enquiry processing, communication or service delivery.
+            Information may also be disclosed where required by applicable law or a
+            lawful request.
           </p>
         </section>
 
         <!-- COOKIES -->
 
         <section class="legal-page__section">
-          <h2 class="legal-page__heading">
-            4. Cookies and Similar Technologies
-          </h2>
+          <h2 class="legal-page__heading">4. Cookies and Similar Technologies</h2>
 
           <p class="legal-page__text">
-            Our website may use cookies or similar technologies to support
-            functionality, security, performance, and user experience.
+            The website does not currently use a dedicated visitor analytics system or
+            advertising tracking implemented by Elevate Business Solutions. We do not
+            currently set cookies or use localStorage or sessionStorage for visitor
+            tracking.
+          </p>
+
+          <p class="legal-page__text">
+            Hosting or third-party services used to deliver the website may process
+            technical information and may use cookies or similar technologies
+            according to their own policies. This policy will be updated if our use of
+            these technologies changes.
           </p>
         </section>
 
@@ -187,29 +190,61 @@
           <h2 class="legal-page__heading">6. Third-Party Services</h2>
 
           <p class="legal-page__text">
-            Our website may use third-party services for functions such as
-            hosting, contact-form processing, analytics, or other website
-            functionality. Such services may process information according to
-            their own policies.
+            The website uses Netlify form processing. Enquiry submissions may be
+            processed through the hosting and form infrastructure used to operate the
+            site.
+          </p>
+
+          <p class="legal-page__text">
+            Service providers may support hosting, form processing, email and
+            communication, fonts or content delivery, and security or spam prevention.
+            These providers may process information according to their own policies.
+          </p>
+
+          <p class="legal-page__text">
+            Clicking WhatsApp, social or other external links takes you to services
+            governed by those providers' own privacy practices. These links do not by
+            themselves embed those services into this website.
+          </p>
+        </section>
+
+        <section class="legal-page__section">
+          <h2 class="legal-page__heading">7. Information Retention</h2>
+
+          <p class="legal-page__text">
+            Information is retained only for as long as reasonably necessary for the
+            purpose for which it was collected, to manage enquiries or client
+            relationships, or where retention is required for legitimate business or
+            legal purposes.
+          </p>
+
+          <p class="legal-page__text">
+            When information is no longer reasonably required, it may be deleted,
+            anonymized or otherwise securely disposed of where practical.
           </p>
         </section>
 
         <!-- USER RIGHTS -->
 
         <section class="legal-page__section">
-          <h2 class="legal-page__heading">7. Your Rights</h2>
+          <h2 class="legal-page__heading">8. Your Rights</h2>
 
           <p class="legal-page__text">
-            Depending on applicable law, you may have rights concerning personal
-            information we hold about you, including requesting access,
-            correction, or deletion.
+            Subject to applicable law, you may have rights concerning personal
+            information we hold about you, including requesting access, correction or
+            deletion.
+          </p>
+
+          <p class="legal-page__text">
+            To ask about personal information or request access, correction or
+            deletion, contact us at <a href="mailto:hello@elevatebusinesssolutions.dev">hello@elevatebusinesssolutions.dev</a>.
           </p>
         </section>
 
         <!-- POLICY CHANGES -->
 
         <section class="legal-page__section">
-          <h2 class="legal-page__heading">8. Changes to This Policy</h2>
+          <h2 class="legal-page__heading">9. Changes to This Policy</h2>
 
           <p class="legal-page__text">
             We may update this Privacy Policy from time to time. Changes will be
@@ -220,7 +255,7 @@
         <!-- CONTACT -->
 
         <section class="legal-page__section legal-page__section--contact">
-          <h2 class="legal-page__heading">9. Contact Us</h2>
+          <h2 class="legal-page__heading">10. Contact Us</h2>
 
           <p class="legal-page__text">
             If you have questions about this Privacy Policy, please contact
@@ -256,17 +291,12 @@
         </p>
 
         <nav class="legal-page__legal-nav" aria-label="Legal navigation">
-          <a href="privacy-policy.html" aria-current="page"> Privacy Policy </a>
+          <a href="/privacy-policy.html" aria-current="page"> Privacy Policy </a>
 
-          <a href="terms.html"> Terms of Service </a>
+          <a href="/terms.html"> Terms of Service </a>
         </nav>
       </div>
     </footer>
 
-    <!-- =====================================
-       JAVASCRIPT
-  ====================================== -->
-
-    <script src="js/main.js" defer></script>
   </body>
 </html>
